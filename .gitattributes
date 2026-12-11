@@ -50,3 +50,4 @@ samples/riya_narrator__story.wav filter=lfs diff=lfs merge=lfs -text
 samples/riya_narrator__typed_devanagari.wav filter=lfs diff=lfs merge=lfs -text
 samples/riya_narrator__typed_mixed.wav filter=lfs diff=lfs merge=lfs -text
 samples/riya_narrator__typed_roman.wav filter=lfs diff=lfs merge=lfs -text
+cover.png filter=lfs diff=lfs merge=lfs -text

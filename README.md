@@ -4,6 +4,7 @@ language:
 - hi
 - en
 base_model: SparkAudio/Spark-TTS-0.5B
+thumbnail: https://huggingface.co/alpha-ai/LetsVoice-Hinglish-TTS-0.5B/resolve/main/cover.png
 pipeline_tag: text-to-speech
 tags:
 - hinglish
@@ -18,6 +19,8 @@ datasets:
 ---
 
 # LetsVoice Hinglish TTS 0.5B
+
+![LetsVoice Hinglish](cover.png)
 
 **Type Hindi the way you text. Hear it the way it's spoken.**
 
